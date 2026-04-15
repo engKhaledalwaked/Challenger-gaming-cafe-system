@@ -1,0 +1,6 @@
+{
+  "dart.flutterRunAdditionalArgs": [
+    "--dart-define=SUPABASE_URL=https://brgsikodwnjhrabnrnqp.supabase.co",
+    "--dart-define=SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJyZ3Npa29kd25qaHJhYm5ybnFwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ0NDY0NzksImV4cCI6MjA5MDAyMjQ3OX0.New0kKUVitBf99m3l_OPDseWy-jx9Wp_ERkCp5EBEJQ"
+  ]
+}
